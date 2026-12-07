@@ -1,4 +1,4 @@
-title: My Personal Wiki
+title: Sid's Portfolio
 description: A collection of knowledge, notes, and ideas.
 
 remote_theme: just-the-docs/just-the-docs
@@ -11,11 +11,11 @@ plugins:
   - jekyll-seo-tag
 
 collections:
-  wiki:
+  projects:
     output: true
     permalink: /wiki/:path/
 
 just_the_docs:
   collections:
-    wiki:
-      name: Wiki
+    projects:
+      name: Projects
