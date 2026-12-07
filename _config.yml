@@ -1,0 +1,21 @@
+title: My Personal Wiki
+description: A collection of knowledge, notes, and ideas.
+
+remote_theme: just-the-docs/just-the-docs
+
+url: https://thefossrant.com
+baseurl: ""
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+
+collections:
+  wiki:
+    output: true
+    permalink: /wiki/:path/
+
+just_the_docs:
+  collections:
+    wiki:
+      name: Wiki
