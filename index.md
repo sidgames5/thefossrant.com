@@ -10,7 +10,7 @@ This is where I showcase what I've made, researched, and learned throughout my c
 
 ## Browse
 
-- [Projects](wiki/projects/)
+- [Projects](/projects/)
 
 ## Currently exploring
 

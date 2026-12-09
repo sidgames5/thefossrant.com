@@ -13,7 +13,7 @@ plugins:
 collections:
   projects:
     output: true
-    permalink: /wiki/:path/
+    permalink: /projects/:path/
 
 just_the_docs:
   collections:
