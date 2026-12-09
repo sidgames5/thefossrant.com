@@ -19,3 +19,4 @@ just_the_docs:
   collections:
     projects:
       name: Projects
+      nav_exclude: false
