@@ -8,16 +8,15 @@ nav_exclude: true
 
 This is where I showcase what I've made, researched, and learned throughout my career as a student.
 
-## Browse
-
-- [Projects](/projects/)
-
 ## Currently exploring
 
 - Embedded systems
 - Lighting
+- Human-Computer Interaction
 - C++ programming
 
-## Recently added
+## Currently working on
 
-I'll keep adding new articles over time.
+Stay up to date with my current endeavours through my socials. [YouTube](https://www.youtube.com/channel/UC6xFdy2fbj4a_PKEfFXcI5Q), [Instagram](https://www.instagram.com/sid_s028/)
+
+I'm currently taking part in my [December design challenge](/projects/december). Up until December 25th, I'm making one prototype each day following a daily prompt.
